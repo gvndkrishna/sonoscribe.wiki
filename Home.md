@@ -4,6 +4,8 @@ Local speech-to-text for Apple Silicon Macs. Hold **Fn** to dictate with on-devi
 
 - [[Installation]]
 - [[Usage]]
+- [[How-it-works]]
+- [[Glossary]]
 - [[Building]]
 - [[Contributing]]
 - [[Design]]
